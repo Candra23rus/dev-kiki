@@ -1,0 +1,125 @@
+ .timeline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      margin: 30px auto;
+      max-width: 900px;
+    }
+
+    /* Garis utama */
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 25px;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: #ccc;
+      z-index: 1;
+    }
+
+    .step {
+      position: relative;
+      text-align: center;
+      flex: 1;
+      z-index: 2;
+    }
+
+    .step .circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #ccc;
+      margin: 0 auto;
+      line-height: 40px;
+      color: #000;
+      font-weight: bold;
+      z-index: 2;
+      position: relative;
+    }
+
+    .step.active .circle {
+      background: #007bff;
+      color: #fff;
+    }
+
+    .step.completed .circle {
+      background: #28a745;
+      color: #fff;
+    }
+
+    .step p {
+      margin-top: 8px;
+      font-size: 14px;
+    }
+
+    /* garis progress */
+    .progress-line {
+      position: absolute;
+      top: 25px;
+      left: 0;
+      height: 4px;
+      background: #007bff;
+      z-index: 1;
+      transition: width 0.3s ease;
+    }
+    .container {
+    border: 2px solid #333;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 1000px;
+    background: #fff;
+}
+
+.header {
+    background: #333;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.header .menu-icon {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.radio-item {
+    display: block;
+    margin: 15px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.radio-item input {
+    margin-right: 10px;
+}
+
+.buttons {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.btn-primary {
+    background: #333;
+    color: #fff;
+}
+
+.btn-danger {
+    background: #ff3b2e;
+    color: #fff;
+}

@@ -1,0 +1,195 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ced3dbff, #fbfcfcff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.05) 0%, transparent 40%),
+                        radial-gradient(circle at 80% 0%, rgba(255,255,255,0.04) 0%, transparent 30%),
+                        radial-gradient(circle at 0% 80%, rgba(255,255,255,0.03) 0%, transparent 25%);
+            animation: movePattern 15s infinite linear;
+            z-index: 0;
+        }
+
+        @keyframes movePattern {
+            0% { transform: translate(0, 0); }
+            50% { transform: translate(20px, 20px); }
+            100% { transform: translate(0, 0); }
+        }
+
+        .login-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(90px);
+    border-radius: 15px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 100%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    z-index: 0;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+
+        .header {
+    background-color: #333; /* Warna gelap */
+    padding: 20px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #fff;
+    margin: -40px -30px 30px -30px; /* Menyesuaikan posisi agar menyatu dengan card */
+}
+
+.header .logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-size: cover;
+    border: 2px solid #fff;
+}
+
+.header h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            color: #111111ff;
+            font-size: 14px;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid rgba(227, 9, 9, 0.2);
+            outline: 2px solid rgba(74, 106, 161, 0.2);
+            font-size: 14px;
+            background: rgba(255,255,255,0.8);
+        }
+
+        .form-group select {
+            width: 100%;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid rgba(227, 9, 9, 0.2);
+            outline: 2px solid rgba(74, 106, 161, 0.2);
+            font-size: 14px;
+            background: rgba(255,255,255,0.8);
+        }
+
+        .btn {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #dd2476, #ff512f);
+        }
+
+        .extra-link {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .extra-link a {
+            color: #ffd;
+            text-decoration: none;
+        }
+
+        .extra-link a:hover {
+            text-decoration: underline;
+        }
+
+        .error {
+            background: rgba(255, 0, 0, 0.2);
+            padding: 10px;
+            border-radius: 5px;
+            color: #fff;
+            margin-bottom: 15px;
+            font-size: 13px;
+        }
+.login-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    width: 60%;
+}
+
+.login-note {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-note h2 {
+    color: red;
+    font-size: 16px;
+    font-weight: bold;
+      background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+  padding: 10px 80px 10px 80px;
+}
+.hidden {
+      display: none;
+    }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 25px 20px;
+                max-width: 95%;
+            }
+
+            header h2 {
+                font-size: 20px;
+            }
+
+            .form-group input {
+                font-size: 13px;
+                padding: 8px 10px;
+            }
+
+            .btn {
+                font-size: 14px;
+                padding: 8px;
+            }
+        }

@@ -1,0 +1,167 @@
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    /* Header putih */
+    .header-top {
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      background: #fff;
+    }
+
+    .header-top img {
+      height: 60px;
+      margin-right: 15px;
+    }
+
+    .header-title h1 {
+      font-size: 20px;
+      color: #0c6cb0; /* biru */
+      margin-bottom: 3px;
+      font-weight: bold;
+    }
+
+    .header-title span {
+      font-size: 14px;
+      color: #333;
+    }
+
+    /* Navbar hitam */
+    .navbar {
+      background: #37474F;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 20px;
+      border-top: 3px solid #0c6cb0; /* garis biru */
+    }
+   .navbar-biru {
+  background: #009688;
+  color: #fff;
+  display: flex;
+  justify-content: center; /* untuk posisi horizontal */
+  align-items: center;     /* untuk posisi vertical */
+  padding: 8px 20px;
+  border-top: 3px solid #0c6cb0; /* garis biru */
+}
+
+.navbar-biru .logo img {
+  height: 80px; /* lebih rapi pakai px daripada rem */
+}
+    .navbar-left {
+  position: relative;
+  display: inline-block;
+}
+
+.navbar-left a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-size: 14px;
+  padding: 8px 12px;
+  display: block;
+}
+
+/* bungkus dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* isi dropdown (disembunyikan dulu) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #0374ec; /* sama dengan warna navbar */
+  min-width: 180px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.dropdown-content a {
+  color: #fff;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #0c6cb0; /* hover lebih gelap */
+}
+
+/* tampilkan dropdown saat hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* cursor pointer untuk menu utama */
+.dropdown > a {
+  cursor: pointer;
+}
+
+
+    .navbar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .navbar-right span {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .navbar-right img {
+      height: 28px;
+      width: 28px;
+      border-radius: 50%;
+      background: #ddd;
+    }
+  .navbar-right {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+
+        .navbar-right img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        .dropdown-user {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 50px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+            min-width: 150px;
+            z-index: 100;
+        }
+
+        .dropdown-user a {
+            display: block;
+            padding: 10px;
+            color: #333;
+            text-decoration: none;
+            transition: background 0.2s;
+        }
+
+        .dropdown-user a:hover {
+            background: #f1f1f1;
+        }

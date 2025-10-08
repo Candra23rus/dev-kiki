@@ -1,0 +1,146 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+.container {
+  flex: 1; /* konten akan mengisi ruang */
+}
+
+.timeline-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+.timeline-container .step {
+    background: #e0e0e0;
+    color: #333;
+    padding: 10px;
+    width: 120px;
+    text-align: center;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.timeline-container .step.active {
+    background: #0374ec;
+    color: #fff;
+}
+.timeline-container .step.completed {
+    background: #28a745;
+    color: #fff;
+}
+.timeline-container .line {
+    flex: 1;
+    height: 4px;
+    background: #ccc;
+}
+.timeline-container .line.active {
+    background: #0374ec;
+}
+
+/* Container Card */
+.card {
+    border: 2px solid #333;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 1000px;
+    background: #fff;
+}
+
+/* Header */
+.card-header {
+    background: #333;
+    color: #fff;
+    padding: 10px 15px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.card-header i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+/* Form Body */
+.card-body {
+    padding: 20px;
+}
+
+/* Label dan Input */
+.card-body label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.card-body input,
+.card-body select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Small text hint */
+.card-body small {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* Judul section */
+.card-body h5 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.card-body h6 {
+    margin-top: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Tombol */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 5px;
+    margin-top: 30px;
+    border-radius: 4px;
+}
+
+.btn-dark {
+    background: #333;
+    color: #fff;
+}
+
+.btn-danger {
+    background: #ff3b2e;
+    color: #fff;
+}
+
+.footer {
+  background: linear-gradient(135deg, #111, #333);
+  color: #f1f1f1;
+  padding: 30px 0;
+  text-align: center;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.3);
+}
+.footer a {
+  color: #4da3ff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
